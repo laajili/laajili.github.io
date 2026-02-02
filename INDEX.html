@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lajili Mohamed — Page de chercheur</title>
+  <meta name="description" content="Page personnelle de Lajili Mohamed — Chercheur·e en ..." />
+
+  <style>
+    :root{
+      --bg:#0b1220;
+      --card:#101a31;
+      --text:#e8eefc;
+      --muted:#b7c4e6;
+      --accent:#7aa2ff;
+      --border:rgba(255,255,255,.10);
+      --shadow: 0 12px 30px rgba(0,0,0,.35);
+      --radius:18px;
+      --max: 980px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+      background: radial-gradient(1200px 600px at 20% 0%, rgba(122,162,255,.25), transparent 60%),
+                  radial-gradient(900px 500px at 80% 10%, rgba(122,255,205,.12), transparent 55%),
+                  var(--bg);
+      color:var(--text);
+      line-height:1.55;
+    }
+    a{color:var(--accent); text-decoration:none}
+    a:hover{text-decoration:underline}
+    .container{max-width:var(--max); margin:0 auto; padding:28px 18px 60px}
+    .topbar{
+      display:flex; gap:14px; align-items:center; justify-content:space-between;
+      padding:14px 0 22px;
+    }
+    .brand{display:flex; gap:12px; align-items:center}
+    .avatar{
+    width:100px;
+    height:100px;
+    border-radius:50%;
+    object-fit: cover;
+    box-shadow: var(--shadow);
+    border:1px solid rgba(255,255,255,.18);
+    }
+
+    nav{display:flex; gap:14px; flex-wrap:wrap; justify-content:flex-end}
+    nav a{color:var(--muted); font-size:14px; padding:6px 10px; border-radius:10px}
+    nav a:hover{background:rgba(255,255,255,.06); color:var(--text); text-decoration:none}
+
+    .hero{
+      background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.03));
+      border:1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding:26px;
+      display:grid;
+      grid-template-columns: 1.2fr .8fr;
+      gap:22px;
+    }
+    @media (max-width: 820px){
+      .hero{grid-template-columns:1fr}
+      nav{justify-content:flex-start}
+    }
+    h1{margin:0 0 6px; font-size:34px; letter-spacing:.2px}
+    .subtitle{margin:0; color:var(--muted)}
+    .badges{margin-top:14px; display:flex; gap:10px; flex-wrap:wrap}
+    .badge{
+      font-size:13px; color:var(--text);
+      padding:7px 10px; border-radius:999px;
+      background: rgba(122,162,255,.12);
+      border:1px solid rgba(122,162,255,.22);
+    }
+    .card{
+      background: rgba(16,26,49,.75);
+      border:1px solid var(--border);
+      border-radius: var(--radius);
+      padding:18px;
+    }
+    .contact-grid{display:grid; gap:10px}
+    .contact-item{
+      display:flex; gap:10px; align-items:flex-start;
+      padding:10px; border-radius:14px;
+      background: rgba(255,255,255,.04);
+      border:1px solid rgba(255,255,255,.06);
+    }
+    .dot{
+      width:10px; height:10px; border-radius:50%;
+      background: var(--accent); margin-top:6px; flex:0 0 auto;
+      box-shadow: 0 0 0 4px rgba(122,162,255,.14);
+    }
+
+    .sections{margin-top:20px; display:grid; gap:16px}
+    section.card h2{margin:0 0 10px; font-size:18px}
+    .muted{color:var(--muted)}
+    .list{margin:10px 0 0; padding-left:18px}
+    .list li{margin:8px 0}
+    .pub{
+      display:grid; gap:6px;
+      padding:12px; border-radius:14px;
+      border:1px solid rgba(255,255,255,.07);
+      background: rgba(255,255,255,.03);
+      margin:10px 0;
+    }
+    .pub .title{font-weight:650}
+    .pub .meta{font-size:14px; color:var(--muted)}
+    .grid2{display:grid; grid-template-columns:1fr 1fr; gap:14px}
+    @media (max-width: 820px){ .grid2{grid-template-columns:1fr} }
+
+    footer{
+      margin-top:22px; color:rgba(183,196,230,.85);
+      font-size:13px; text-align:center;
+    }
+    .btn{
+      display:inline-flex; align-items:center; gap:8px;
+      margin-top:12px;
+      padding:10px 12px;
+      border-radius:12px;
+      background: rgba(122,162,255,.14);
+      border:1px solid rgba(122,162,255,.25);
+      color:var(--text);
+      text-decoration:none;
+    }
+    .btn:hover{background: rgba(122,162,255,.20); text-decoration:none}
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <div class="topbar">
+      <div class="brand">
+        <img src="photo.jpg" alt="Photo de profil" class="avatar" />
+        <div>
+          <div style="font-weight:700">Lajili Mohamed</div>
+          <div class="muted" style="font-size:13px">Chercheur (PhD) & Chef de projet — Pôle R&D, Audensiel</div>
+
+        </div>
+      </div>
+      <nav>
+        <a href="#about">À propos</a>
+        <a href="#research">Recherche</a>
+        <a href="#publications">Publications</a>
+        <a href="#projects">Projets</a>
+        <a href="#teaching">Enseignement</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+
+    <div class="hero">
+      <div>
+        <h1>Lajili Mohamed</h1>
+        <p class="subtitle">
+          Docteur en mathématiques appliquées, spécialisé en <b>traitement d’images</b> et <b>intelligence artificielle</b>.  
+          Mes travaux portent notamment sur le recalage d’images médicales multimodales, la détection de contours, la segmentation d’images, la détection d’objets, ainsi que le <b>deep learning</b> et le <b>machine learning</b>.
+        </p>
+
+
+        <div class="badges">
+          <span class="badge">Modélisation mathématique</span>
+          <span class="badge">EDP d’ordre élevé</span>
+          <span class="badge">Problèmes inverses</span>
+          <span class="badge">Analyse numérique</span>
+          <span class="badge">Optimisation topologique</span>
+          <span class="badge">Gradient topologique</span>
+          <span class="badge">Méthodes variationnelles</span>
+          <span class="badge">Optimisation</span>
+          <span class="badge">Traitement d’images</span>
+          <span class="badge">Imagerie cérébrale</span>
+          <span class="badge">Vision par ordinateur</span>
+          <span class="badge">Apprentissage profond</span>
+        </div>
+
+        <!--<a class="btn" href="#" target="_blank" rel="noreferrer">📄 Télécharger mon CV (PDF)</a>-->
+        <!-- Remplace href="#" par un lien vers ton CV -->
+      </div>
+
+      <div class="card" id="contact">
+        <h2 style="margin:0 0 10px">Contacts</h2>
+        <div class="contact-grid">
+          <div class="contact-item"><span class="dot"></span><div><b>Email</b><div class="muted">m.lajili@audensiel.com</div></div></div>
+          <div class="contact-item"><span class="dot"></span><div><b>Affiliation</b><div class="muted">Lab'Innov - Audensiel</div></div></div>
+          <div class="contact-item"><span class="dot"></span><div><b>Google Scholar</b><div class="muted"><a href="https://scholar.google.com/citations?user=vTzTlSkAAAAJ&hl=fr&oi=ao" target="_blank" rel="noreferrer">Profil Scholar</a></div></div></div>
+          <div class="contact-item"><span class="dot"></span><div><b>ORCID</b><div class="muted"><a href="https://orcid.org/0000-0002-9508-3587" target="_blank" rel="noreferrer">0000-0002-9508-3587</a></div></div></div>
+          
+          <div class="contact-item"><span class="dot"></span><div><b>LinkedIn</b><div class="muted"><a href="https://www.linkedin.com/in/mohamed-lajili-36239a181/" target="_blank" rel="noreferrer">linkedin.com/in/tonprofil</a></div></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="sections">
+      <section class="card" id="about">
+        <h2>À propos</h2>
+        <p class="muted" style="margin:0">
+          Je suis docteur en mathématiques appliquées, spécialisé en modélisation pour le traitement d’images, la vision par ordinateur et le deep learning. 
+          Ma thèse en cotutelle (Université de Haute-Alsace / ENIT Tunis) a été consacrée au recalage d’images médicales multimodales, avec le développement d’approches variationnelles d’optimisation et de méthodes multi-niveaux non supervisées. 
+          Je suis actuellement chercheur et chef de projet au sein du pôle R&D d’Audensiel.
+
+        </p>
+      </section>
+
+      <section class="card" id="research">
+        <h2>Axes de recherche</h2>
+        <div class="grid2">
+          <div>
+            <ul class="list">
+              <li><b>Recalage d’images médicales multimodales</b> : méthodes robustes pour gérer les variations de contraste et les déformations importantes.</li>
+              <li><b>Modélisation variationnelle</b> : formulation de fonctionnelles d’énergie, termes de similarité et régularisations pour l’optimisation.</li>
+              <li><b>Problèmes inverses</b> : reconstruction et estimation de paramètres à partir de données médicales et tomographiques.</li>
+              <li><b>EDP d’ordre élevé & analyse numérique</b> : schémas numériques, stabilité et résolution efficace.</li>
+            </ul>
+          </div>
+
+          <div>
+            <ul class="list">
+              <li><b>Optimisation topologique</b> : gradient topologique et critères de second ordre pour la conception de termes efficaces.</li>
+              <li><b>IA pour l’imagerie</b> : deep learning / machine learning pour recalage non supervisé, segmentation et détection d’objets.</li>
+              <li><b>Optimisation des algorithmes deep learning</b> : parallélisation, distribution de calcul, et accélération des architectures pour l’entraînement et l’inférence.</li>
+              <li><b>Détection de contours</b> : méthodes multi-échelle et robustes pour l’analyse de structures fines.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+
+
+      <section class="card" id="publications">
+        <h2>Publications sélectionnées</h2>
+
+        <div class="pub">
+          <div class="title">Edge detection from X-ray tomographic data for geometric image registration</div>
+          
+          <div class="meta">
+            
+            <a href="https://doi.org/10.1002/mma.8905" target="_blank" rel="noreferrer">DOI</a> ·
+           
+          </div>
+        </div>
+
+        <div class="pub">
+          <div class="title">Edge sketches for multi-modal image registration based on Blake–Zisserman type energy</div>
+          <div class="meta">
+            <a href="https://doi.org/10.1007/s40314-022-02020-z" target="_blank" rel="noreferrer">DOI</a>
+          </div>
+        </div>
+
+        <div class="pub">
+          <div class="title">Unsupervised deep learning for geometric feature detection and multilevel-multimodal image registration</div>
+          <div class="meta">
+            <a href="https://doi.org/10.1007/s10489-024-05585-w" target="_blank" rel="noreferrer">DOI</a>
+          </div>
+        </div>
+
+        <div class="pub">
+          <div class="title">Unsupervised edge detection with a variational energy-driven deep network</div>
+          <div class="meta">
+            <a href="https://doi.org/10.1007/s00371-025-04152-9" target="_blank" rel="noreferrer">DOI</a>
+          </div>
+        </div>    
+        
+        <div class="pub">
+          <div class="title">Multimodal image registration based on geometric similarity term</div>
+          <div class="meta">
+            <a href="https://hal.science/hal-03703711v1" target="_blank" rel="noreferrer">DOI</a>
+          </div>
+        </div>    
+
+        <div class="pub">
+          <div class="title">Advanced models for multi-modal image registration</div>
+          <div class="meta">
+            <a href="https://hal.science/tel-04538492v1" target="_blank" rel="noreferrer">DOI</a>
+          </div>
+        </div>  
+  
+      </section>
+
+      <section class="card" id="projects">
+        <h2>Projets</h2>
+        <ul class="list">
+          <li><b>Hypérion</b> — Projet de perception visuelle temps réel pour la robotique, combinant acquisition stéréoscopique, détection de contours, segmentation et reconstruction 3D. Le pipeline vise une haute précision et une forte robustesse en conditions dégradées, avec une latence réduite.</li>
+
+          <li><b>MLCUT</b> — Plateforme dédiée à la parallélisation des réseaux de neurones sur CPU/GPU, via une interface interactive pour expérimenter différentes stratégies d’optimisation. Elle permet de benchmarker des approches distribuées (threads, multiprocessing, Dask) sur plusieurs tâches de ML.</li>
+
+          
+        </ul>
+      
+
+      </section>
+
+      <section class="card" id="teaching">
+        <h2>Enseignement & encadrement</h2>
+        <ul class="list">
+          <li><b>Analyse Numérique Matricielle & Analyse Numérique Non Linéaire</b> : préparation et enseignement (cours et TD), 1ère année ingénierie.</li>
+          <li><b>Projet d’Analyse Numérique</b> : enseignement des travaux pratiques (MATLAB) pour l’application des concepts théoriques, 1ère année ingénierie.</li>
+          <li><b>Encadrement</b> : supervision de stagiaires de fin d’études (niveau Master et Ingénierie) en environnement R&D.</li>
+        </ul>
+      </section>
+
+
+    </div>
+
+    <footer>
+      © <span id="y"></span> Lajili Mohamed — Dernière mise à jour : <span class="muted">Janvier 2026</span>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
